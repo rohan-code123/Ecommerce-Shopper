@@ -14,7 +14,7 @@ export const Navbar = () => {
   return (
     <nav>
       <div className="nav-logo">
-        <img src={logo} alt=''/>
+        <img src={logo} />
         <p>Shopper</p>
         </div>
       <ul className='nav-menu'>
