@@ -11,27 +11,28 @@ export const Navbar = () => {
   const [menu, setMenu] = useState("shop");
 
 
+
   return (
     <nav>
       <div className="nav-logo">
         <img src={logo} />
-        <p>Shopper</p>
+        <p>SHOPPER</p>
         </div>
       <ul className='nav-menu'>
         
-           <Link to={"/"}><li onClick={() => {setMenu("shop")}}>Shop{menu==="shop"?<hr/>:<></>}</li></Link>
-           <Link to={"/Men"}><li onClick={() => {setMenu("Men")}}>Men{menu==="Men"?<hr/>:<></>}</li></Link>
-           <Link to={"/Women"}><li onClick={() => {setMenu("Women")}}>Women{menu==="Women"?<hr/>:<></>}</li></Link>
-           <Link to={"/Kid"}><li onClick={() => {setMenu("Kid")}}>Kids{menu==="Kid"?<hr/>:<></>}</li></Link>
+           <li onClick={() => {setMenu("shop")}}><Link style={{textDecoration: 'none'}} to={"/"}>Shop</Link>{menu==="shop"?<hr/>:<></>}</li>
+           <li onClick={() => {setMenu("Men")}}><Link  style={{textDecoration: 'none'}} to={"/ShopCategory"}>Men</Link>{menu==="Men"?<hr/>:<></>}</li>
+           <li onClick={() => {setMenu("Women")}}><Link  style={{textDecoration: 'none'}} to={"/ShopCategory"}>Women</Link>{menu==="Women"?<hr/>:<></>}</li>
+           <li onClick={() => {setMenu("Kid")}}><Link style={{textDecoration: 'none'}} to={"/ShopCategory"}>Kids</Link>{menu==="Kid"?<hr/>:<></>}</li>
       </ul>
 
       <div className="nav-login-cart">
       
-        <button>Login</button>
-       <div className="nav-wishlist">
-        <img src={cart} alt="" />
-        <div className="nav-cart-count">0</div>
-        </div></div>
+        <Link to={"/login"}><button >Login</button></Link>
+       <Link to={"/cart"}><img src={cart} alt="" /></Link>
+        
+        <div className="nav-cart-count" >0</div>
+        </div>
     </nav>
   )
 }
