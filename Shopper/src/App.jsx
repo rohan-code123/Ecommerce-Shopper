@@ -32,8 +32,6 @@ function App() {
       <Route path='/product' element={<Product/>}/>
       <Route path=':productId' element={<Product/>}/>
        </Routes>
-
-       
        <Routes>
        
         <Route path='cart' element={<Cart/>}/>
